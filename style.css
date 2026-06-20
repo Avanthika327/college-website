@@ -1,0 +1,148 @@
+/* General Setup */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth; /* Smooth scrolling required in Task 4 */
+}
+
+/* Header & Navbar (Task 4) */
+header {
+    background-color: #0d2c54;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #c9a66b;
+}
+
+/* Hero Section (Task 1) */
+.hero {
+    background-color: #f1f5f9;
+    text-align: center;
+    padding: 100px 20px;
+    border-bottom: 4px solid #0d2c54;
+}
+
+.hero h1 {
+    color: #0d2c54;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+}
+
+.btn {
+    background-color: #0d2c54;
+    color: white;
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: #c9a66b;
+}
+
+/* Sections & Grid Layout (Task 4 Cards) */
+.section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.bg-light {
+    background-color: #f8fafc;
+}
+
+.section h2 {
+    color: #0d2c54;
+    margin-bottom: 30px;
+}
+
+.grid {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    width: 200px;
+    font-weight: bold;
+}
+
+.bg-blue {
+    background-color: #0d2c54;
+    color: white;
+}
+
+/* Placement & Updates */
+.placement-box {
+    background: #f1f5f9;
+    padding: 20px;
+    max-width: 500px;
+    margin: 0 auto 20px;
+    border-radius: 8px;
+}
+
+.testimonial {
+    font-style: italic;
+    color: #555;
+}
+
+.updates-list {
+    list-style: none;
+    max-width: 500px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.updates-list li {
+    padding: 10px;
+    background: white;
+    margin-bottom: 10px;
+    border-left: 5px solid #0d2c54;
+    border-radius: 4px;
+}
+
+/* Footer (Task 4) */
+footer {
+    background-color: #0d2c54;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Mobile Responsive View (Task 4) */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 10px;
+    }
+    nav a {
+        margin: 0 7px;
+    }
+}
